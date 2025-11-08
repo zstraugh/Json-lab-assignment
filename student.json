@@ -1,0 +1,8 @@
+{
+  "students" : [
+    {"name": "Rahul" , "major" : "cumperscience", "grade" : 95},
+    {"name": "Rob" , "major" : "math", "grade" : 95},
+    {"name": "Steve" , "major" : "art", "grade" : 50},
+    {"name": "Ally" , "major" : "music", "grade" : 95}
+  ]
+}
